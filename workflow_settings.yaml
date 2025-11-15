@@ -1,0 +1,4 @@
+defaultProject: governed-data-ekzefrf80o
+defaultDataset: dataform
+defaultAssertionDataset: dataform_assertions
+dataformCoreVersion: 3.0.26
